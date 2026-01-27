@@ -56,7 +56,7 @@ Articles are intentionally concise and opinionated.
 
 ## Recommended Starting Points
 
-- [Engineering Culture Is a Leadership Problem, Not a Team One](articles/leadership/engineering-culture-is-a-leadership-problem.md)
+- [Engineering Culture Is a Leadership Problem — and Why It Matters](articles/leadership/engineering-culture-is-a-leadership-problem.md)
 
 
 ---
